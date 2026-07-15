@@ -1,0 +1,10 @@
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+# secrets
+.env
+.env.*
+# runtime logs / state
+*.log
+last_run.log
